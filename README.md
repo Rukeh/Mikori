@@ -1,2 +1,3 @@
 # Mikori
-Nothing to see right now
+
+A fully local French voice-assistant
